@@ -54,3 +54,4 @@ Se recomienda organizar los archivos de la siguiente manera:
 - `/k8s`: Carpeta con todos los ficheros `.yaml`.
 - `/screenshots`: Capturas de pantalla de la consola de GCP.
 - `README.md`: Este archivo con las conclusiones o notas de los equipos.
+Challenge 6: Automatic GKE deployment.
